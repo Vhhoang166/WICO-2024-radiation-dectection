@@ -1,0 +1,20 @@
+### Test POST - Send radiation data
+POST http://localhost:3000/api/radiation
+Content-Type: application/json
+
+{
+    "device_id": "ESP32_001",
+    "cpm": 120,
+    "dosage": 0.68,
+    "timestamp": 1234567890
+}
+
+### Test GET - Get latest radiation data
+GET http://localhost:3000/api/radiation/latest
+
+### Test GET - Get all radiation data
+GET http://localhost:3000/api/radiation
+
+### Health Check
+GET http://localhost:3000/api/health
+

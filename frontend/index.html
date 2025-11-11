@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Radiation Monitor Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>☢️ Radiation Monitoring Dashboard</h1>
+            <p class="subtitle">Real-time Multi-Device Radiation Detection System</p>
+        </header>
+        
+        <main>
+            <!-- Device Selector -->
+            <div class="device-selector">
+                <label for="device-select">Select Device:</label>
+                <select id="device-select">
+                    <option value="all">All Devices</option>
+                </select>
+                <button id="refresh-devices" class="refresh-btn">🔄 Refresh</button>
+            </div>
+            
+            <!-- Single Device View -->
+            <div id="single-device-view" class="device-view">
+                <div class="card">
+                    <h2>Current Radiation Level</h2>
+                    <div id="dosage" class="dosage-display">Loading...</div>
+                    <div class="unit">μSv/h (Microsieverts per hour)</div>
+                </div>
+                
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3>CPM</h3>
+                        <div id="cpm" class="stat-value">--</div>
+                        <p class="stat-label">Counts per minute</p>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <h3>Device ID</h3>
+                        <div id="device-id" class="stat-value">--</div>
+                        <p class="stat-label">ESP32 Device</p>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <h3>Location</h3>
+                        <div id="location" class="stat-value">--</div>
+                        <p class="stat-label">Device Location</p>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <h3>Last Update</h3>
+                        <div id="timestamp" class="stat-value">--</div>
+                        <p class="stat-label">Time</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Multi-Device View -->
+            <div id="multi-device-view" class="device-view" style="display: none;">
+                <div class="devices-grid" id="devices-grid">
+                    <!-- Devices will be dynamically added here -->
+                </div>
+            </div>
+            
+            <!-- Charts Section -->
+            <div class="charts-section">
+                <div class="chart-card">
+                    <h2>Historical Trend (24h)</h2>
+                    <canvas id="trendChart"></canvas>
+                </div>
+                <div class="chart-card">
+                    <h2>Device Comparison</h2>
+                    <canvas id="comparisonChart"></canvas>
+                </div>
+            </div>
+            
+            <!-- Alerts Panel -->
+            <div class="alerts-panel">
+                <h2>🚨 Active Alerts</h2>
+                <div id="alerts-list" class="alerts-list">
+                    <p class="no-alerts">No active alerts</p>
+                </div>
+            </div>
+            
+            <!-- Status Indicator -->
+            <div class="status-indicator">
+                <span id="status-dot" class="status-dot"></span>
+                <span id="status-text">Connecting...</span>
+            </div>
+        </main>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

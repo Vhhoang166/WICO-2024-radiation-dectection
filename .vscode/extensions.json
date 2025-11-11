@@ -1,0 +1,15 @@
+{
+    "recommendations": [
+        "platformio.platformio-ide",
+        "ms-vscode.cpptools",
+        "dbaeumer.vscode-eslint",
+        "esbenp.prettier-vscode",
+        "eamodio.gitlens",
+        "ritwickdey.liveserver",
+        "humao.rest-client",
+        "mongodb.mongodb-vscode",
+        "usernamehw.errorlens",
+        "pkief.material-icon-theme"
+    ]
+}
+

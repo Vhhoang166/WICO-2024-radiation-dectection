@@ -1,0 +1,30 @@
+{
+  "name": "iot-radiation-project",
+  "version": "1.0.0",
+  "description": "Complete IoT Radiation Monitoring System - Firmware, Backend, and Frontend",
+  "scripts": {
+    "start": "cd server && npm start",
+    "dev": "concurrently \"cd server && npm start\" \"cd server && npm run simulator\"",
+    "server": "cd server && npm start",
+    "simulator": "cd server && npm run simulator",
+    "simulate": "cd server && npm run simulator",
+    "upload": "cd firmware && pio run --target upload",
+    "monitor": "cd firmware && pio device monitor",
+    "build": "cd firmware && pio run",
+    "install": "cd server && npm install",
+    "setup": "cd server && npm install && echo '✅ Setup complete! Run: npm start'"
+  },
+  "keywords": [
+    "iot",
+    "esp32",
+    "radiation",
+    "platformio",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
+

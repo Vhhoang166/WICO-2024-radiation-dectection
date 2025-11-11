@@ -1,0 +1,54 @@
+# Dependencies
+node_modules/
+server/node_modules/
+package-lock.json
+server/package-lock.json
+
+# Environment variables
+.env
+server/.env
+.env.local
+.env.*.local
+
+# PlatformIO
+firmware/.pio/
+firmware/.vscode/
+firmware/.pioenvs/
+firmware/.piolibdeps/
+
+# VS Code
+.vscode/settings.json
+.vscode/launch.json
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+logs/
+
+# MongoDB
+data/
+*.db
+
+# Build outputs
+dist/
+build/
+*.o
+*.elf
+*.bin
+
+# IDE
+.idea/
+*.iml
+
+# Temporary files
+tmp/
+temp/
+*.tmp
